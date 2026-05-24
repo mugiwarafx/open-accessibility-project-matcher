@@ -1,0 +1,11 @@
+need_id,request,category,project_type,skills,risk_level
+1,"Need large buttons for tablet activities for people with multiple sclerosis","cognitive accessibility","accessible PWA","frontend,a11y,UX",medium
+2,"Website form is hard to use with screen reader","web accessibility","form audit","HTML,WCAG,screen reader testing",low
+3,"Need simple communication board for non-verbal users","AAC","communication tool","UX,a11y,caregiver validation",high
+4,"Need easy read documents for public services","plain language","document checker","NLP,plain language,a11y",medium
+5,"Need accessible event registration form","web accessibility","accessible form template","frontend,WCAG,testing",low
+6,"Caregivers need a dashboard that works offline in rural areas","assistive technology","offline-first dashboard","frontend,offline,UX",medium
+7,"Older people struggle to read the association website","web accessibility","readability and contrast audit","WCAG,UX,content design",low
+8,"Need a captioning helper for local community meetings","sensory accessibility","live captioning tool","speech-to-text,UX",medium
+9,"Need a simple AAC board for a child with autism at school","AAC","communication tool","UX,a11y,educator validation",high
+10,"Public transport app is not usable with screen reader on iPhone","web accessibility","mobile a11y audit","iOS,VoiceOver,WCAG",low

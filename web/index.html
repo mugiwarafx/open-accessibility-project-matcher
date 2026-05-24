@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Open Accessibility Project Matcher</title>
+  <meta name="description" content="Turn an accessibility need into a structured open-source project suggestion.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <h1>Open Accessibility Project Matcher</h1>
+    <p class="lede">
+      Describe an accessibility need in plain language.
+      Get a suggested open-source project type, similar tools, required skills,
+      and a flag for human review when the request is sensitive.
+    </p>
+  </header>
+
+  <main id="main">
+    <form id="match-form" novalidate>
+      <label for="request">Accessibility need</label>
+      <p id="request-help" class="help">
+        Example: "Our association needs a simple tablet app with large buttons for cognitive exercises."
+      </p>
+      <textarea
+        id="request"
+        name="request"
+        rows="5"
+        aria-describedby="request-help"
+        required
+      ></textarea>
+
+      <div class="actions">
+        <button type="submit">Match</button>
+        <button type="button" id="example-btn" class="secondary">Try an example</button>
+      </div>
+    </form>
+
+    <section id="result-section" aria-live="polite" aria-busy="false" hidden>
+      <h2>Suggested project</h2>
+      <dl id="result">
+        <dt>Project type</dt>
+        <dd id="r-type"></dd>
+
+        <dt>Category</dt>
+        <dd id="r-category"></dd>
+
+        <dt>Confidence</dt>
+        <dd id="r-confidence"></dd>
+
+        <dt>Required skills</dt>
+        <dd id="r-skills"></dd>
+
+        <dt>Similar templates</dt>
+        <dd id="r-similar"></dd>
+
+        <dt>Human review</dt>
+        <dd id="r-review"></dd>
+      </dl>
+
+      <details>
+        <summary>Show raw JSON</summary>
+        <pre><code id="r-json"></code></pre>
+      </details>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>
+      Building AI course project.
+      Source on <a href="https://github.com/mugiwarafx/open-accessibility-project-matcher">GitHub</a>.
+      Runs fully in your browser. No data is sent anywhere.
+    </p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

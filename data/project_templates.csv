@@ -1,0 +1,9 @@
+template_id,name,description,skills,risk_level
+T1,"Accessible Cognitive Activity PWA","Progressive web app with large buttons, low cognitive load, offline support for tablet use in therapy or association settings.","frontend,a11y,UX,offline",medium
+T2,"Plain Language Document Checker","Tool that checks public documents for plain language and easy read rules.","NLP,plain language,a11y",medium
+T3,"Accessible Form Template","Reusable accessible form components following WCAG, with screen reader and keyboard testing.","frontend,WCAG,testing",low
+T4,"Communication Board for AAC","Simple symbol-based communication board with caregiver and educator validation.","UX,a11y,caregiver validation",high
+T5,"Offline-First Caregiver Dashboard","Dashboard for caregivers that works offline and syncs when online.","frontend,offline,UX",medium
+T6,"Live Captioning Helper","Open tool that adds live captions to small community meetings.","speech-to-text,UX",medium
+T7,"Mobile Accessibility Audit Kit","Checklist and scripts to audit mobile apps for VoiceOver and TalkBack support.","iOS,Android,WCAG",low
+T8,"Readability and Contrast Audit","Audit tool that reports readability and contrast issues on a given website.","WCAG,UX,content design",low
